@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+<h2>I-Tech</h2>
+<a href="#" onclick="showSection('attendance')">Attendance</a>
+<a href="#" onclick="showSection('fees')">Fees</a>
+<a href="#" onclick="showSection('exam')">Online Test</a>
+<a href="#" onclick="showSection('excel')">Excel Practice</a>
+<a href="#" onclick="showSection('compiler')">Python Compiler</a>
+<a href="CertificateGenerator.html">Certificate</a>
+<a href="#" onclick="showSection('notice')">Notice</a>
+</div>
+
+<div class="content">
+
+<div id="attendance" class="section">
+<h3>Attendance</h3>
+<p>Present: 85%</p>
+</div>
+
+<div id="fees" class="section">
+<h3>Fee Tracker</h3>
+<p>Total: ₹10,000</p>
+<p>Paid: ₹8,000</p>
+<p>Due: ₹2,000</p>
+</div>
+
+<div id="exam" class="section">
+<h3>Online Test</h3>
+<p>2 + 2 = ?</p>
+<input type="radio" name="q1" value="3">3
+<input type="radio" name="q1" value="4">4
+<br>
+<button onclick="checkAnswer()">Submit</button>
+<p id="result"></p>
+</div>
+
+<div id="excel" class="section">
+<h3>Excel Practice Dashboard</h3>
+<ul>
+<li>Create Marksheet</li>
+<li>Use SUM Function</li>
+<li>Create Chart</li>
+</ul>
+</div>
+
+<div id="compiler" class="section">
+<h3>Python Compiler (Demo)</h3>
+<textarea id="code">print("Hello I-Tech")</textarea>
+<br>
+<button onclick="runCode()">Run</button>
+<pre id="output"></pre>
+</div>
+
+<div id="notice" class="section">
+<h3>Notice Board</h3>
+<div id="noticeData"></div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
